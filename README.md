@@ -1,5 +1,9 @@
 # Chatbot With LangChain 🦜🔗
 
+> 🌐 **Live Demo:** [Streamlit App](https://chatbot-with-langchain.streamlit.app/) | 
+
+**Repository:** [GitHub](https://github.com/nensisenjaliya01/Chatbot-With-Langchain)
+
 Welcome to the **Chatbot With LangChain** repository! **This entire project is built using LangChain.** It demonstrates how LangChain acts as the central orchestrator for building modern generative AI applications. From deploying web interfaces and APIs, to seamlessly integrating Retrieval-Augmented Generation (RAG) with vector databases, LangChain handles it all.
 
 ## 💡 What We Built in This Project
