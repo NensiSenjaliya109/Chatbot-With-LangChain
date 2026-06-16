@@ -1,0 +1,10 @@
+langchain-mistralai
+langchain-core
+streamlit
+python-dotenv
+langserve
+fastapi
+uvicorn
+langchain
+langchain-google-genai
+langchain-groq
